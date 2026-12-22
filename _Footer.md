@@ -1,1 +1,1 @@
-Maclink — autor / author: Tomasz SP5XTF · podziękowania za wsparcie, testy i pomysły / thanks for support, testing and ideas: Tomasz SP5BOM · MIT License. Not affiliated with the Winlink Development Team or EA5HVK (VARA). · Projekt niezależny, niezwiązany z Winlink Development Team ani z EA5HVK (VARA).
+QSO Studio · GPL-3.0 · [Zgłoś błąd](../issues/new/choose)
